@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium CPA Offers - Maximize Your Earnings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #2563eb;
+            --primary-dark: #1e40af;
+            --light-gray: #f8f9fa;
+            --dark-text: #1a2a4a;
+        }
+
+        html, body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: var(--dark-text);
+        }
+
+        /* Top Header Bar */
+        .top-header {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            color: white;
+            padding: 12px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header-info {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-info i {
+            font-size: 15px;
+        }
+
+        .header-social {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .header-social a {
+            color: white;
+            font-size: 16px;
+            transition: opacity 0.3s ease;
+        }
+
+        .header-social a:hover {
+            opacity: 0.8;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background: white;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo i {
+            font-size: 28px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            color: var(--dark-text);
+            text-decoration: none;
+            padding: 10px 16px;
+            font-weight: 500;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.3s ease;
+            border-radius: 6px;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-blue);
+            background: #f0f4ff;
+        }
+
+        .dropdown-arrow {
+            font-size: 12px;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        .nav-item.active .nav-link {
+            color: var(--primary-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: white;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+            position: relative;
+            overflow: hidden;
+            align-items: center;
+        }
+
+        .hero-content {
+            padding: 60px 40px;
+            z-index: 2;
+            position: relative;
+        }
+
+        .hero-title {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-subtitle {
+            font-size: 16px;
+            color: #4b5563;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 450px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+        }
+
+        .hero-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+        }
+
+        /* Blue Wave Background */
+        .hero-background {
+            position: absolute;
+            right: -100px;
+            top: -50px;
+            width: 800px;
+            height: 700px;
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(-45deg);
+            z-index: 1;
+        }
+
+        .hero-image {
+            position: relative;
+            z-index: 3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+
+        .isometric-illustration {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .illustration-svg {
+            filter: drop-shadow(0 20px 40px rgba(30, 64, 175, 0.2));
+        }
+
+        /* Review Section */
+        .review-section {
+            background: white;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+            border-top: 1px solid #e5e7eb;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .review-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .review-logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--dark-text);
+        }
+
+        .review-logo img {
+            height: 24px;
+        }
+
+        .review-stars {
+            display: flex;
+            gap: 4px;
+            font-size: 14px;
+        }
+
+        .star {
+            color: #fbbf24;
+        }
+
+        .star.empty {
+            color: #e5e7eb;
+        }
+
+        .review-text {
+            font-size: 12px;
+            color: #6b7280;
+            text-align: center;
+        }
+
+        /* Offers Grid Section */
+        .offers-section {
+            background: #f8f9fa;
+            padding: 60px 40px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            font-size: 16px;
+            color: #6b7280;
+        }
+
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Offer Card */
+        .offer-card {
+            background: white;
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            position: relative;
+            border: 1px solid #e5e7eb;
+        }
+
+        .offer-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(37, 99, 235, 0.15);
+            border-color: var(--primary-blue);
+        }
+
+        .offer-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: var(--primary-blue);
+            margin-bottom: 16px;
+        }
+
+        .offer-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .offer-meta {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 6px 10px;
+            background: #f0f4ff;
+            border-radius: 6px;
+            font-size: 12px;
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+
+        .payout-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            color: white;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+        .claim-offer-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-dark) 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: auto;
+        }
+
+        .claim-offer-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+        }
+
+        /* Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 20, 50, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 10000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            animation: slideUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: #6b7280;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--dark-text);
+        }
+
+        .modal-header {
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .modal-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+
+        .modal-subtitle {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background: #e5e7eb;
+            border-radius: 3px;
+            margin-bottom: 28px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-blue) 0%, var(--primary-dark) 100%);
+            border-radius: 3px;
+            transition: width 0.4s ease;
+        }
+
+        .question-container {
+            margin-bottom: 28px;
+        }
+
+        .question-label {
+            display: block;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 14px;
+        }
+
+        .options-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 14px;
+            background: #f8f9fa;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .radio-option:hover {
+            background: #f0f4ff;
+            border-color: var(--primary-blue);
+        }
+
+        .radio-option input[type="radio"] {
+            cursor: pointer;
+            accent-color: var(--primary-blue);
+            width: 18px;
+            height: 18px;
+        }
+
+        .radio-option label {
+            cursor: pointer;
+            flex: 1;
+            margin: 0;
+            font-size: 14px;
+            color: var(--dark-text);
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 12px 14px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: all 0.3s ease;
+            color: var(--dark-text);
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            background: #f0f4ff;
+        }
+
+        .input-field::placeholder {
+            color: #9ca3af;
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 28px;
+        }
+
+        .modal-btn {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary {
+            background: #e5e7eb;
+            color: var(--dark-text);
+        }
+
+        .btn-secondary:hover {
+            background: #d1d5db;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-dark) 100%);
+            color: white;
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .processing-container {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .processing-spinner {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+            border: 4px solid #e5e7eb;
+            border-top-color: var(--primary-blue);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .processing-text {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 8px;
+        }
+
+        .processing-subtext {
+            font-size: 13px;
+            color: #6b7280;
+        }
+
+        /* Security Badge Footer */
+        .security-footer {
+            background: linear-gradient(135deg, #f0f9ff 0%, #f8faff 100%);
+            border-top: 2px solid #e0e7ff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            color: #0f172a;
+            min-height: 60px;
+        }
+
+        .security-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #e0e7ff;
+            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.1);
+        }
+
+        .security-badge i {
+            color: var(--primary-blue);
+            font-size: 16px;
+        }
+
+        .security-badge-text {
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+
+        .security-badge-sub {
+            font-size: 11px;
+            color: #64748b;
+            margin-left: 8px;
+            padding-left: 8px;
+            border-left: 1px solid #e0e7ff;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: auto;
+                padding: 40px 0;
+            }
+            .hero-background { display: none; }
+            .hero-image { display: none; }
+            .hero-content { padding: 40px 20px; }
+            .hero-title { font-size: 36px; }
+            .top-header { padding: 12px 20px; }
+            .navbar { padding: 0 20px; }
+            .review-section { padding: 30px 20px; gap: 30px; }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title { font-size: 28px; }
+            .hero-subtitle { font-size: 14px; }
+            .nav-menu { display: none; }
+            .section-title { font-size: 28px; }
+            .offers-grid { grid-template-columns: 1fr; }
+            .modal { padding: 30px 24px; }
+            .review-section { gap: 20px; }
+            .offers-section { padding: 40px 20px; }
+            .security-footer { padding: 20px 16px; }
+        }
+
+        @media (max-width: 480px) {
+            .header-left { display: none; }
+            .review-item { min-width: 100%; }
+            .hero-title { font-size: 24px; }
+            .modal-buttons { flex-direction: column; }
+            .security-badge-text { font-size: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="header-left">
+            <div class="header-info">
+                <i class="fas fa-phone"></i>
+                <span>+1 234-567-8900</span>
+            </div>
+            <div class="header-info">
+                <i class="fas fa-envelope"></i>
+                <span>support@offers.com</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <span style="margin-right: 20px; font-weight: 600;">Featured Offers Available</span>
+        </div>
+        <div class="header-social">
+            <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-gift"></i>
+            REWARDS
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="#" class="nav-link">Offers <span class="dropdown-arrow">▼</span></a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Devices <span class="dropdown-arrow">▼</span></a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Countries <span class="dropdown-arrow">▼</span></a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Payouts <span class="dropdown-arrow">▼</span></a>
+            </li>
+            <li class="nav-item active">
+                <a href="#" class="nav-link">Search</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Help Desk <span class="dropdown-arrow">▼</span></a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Think Smart & Maximize Your Earnings!</h1>
+            <p class="hero-subtitle">Discover a variety of CPA offers. Your competition isn't waiting! Gain a lasting advantage and claim your next payout today.</p>
+            <button class="hero-button" onclick="scrollToOffers()">Explore Offers</button>
+        </div>
+        <div class="hero-image">
+            <svg class="isometric-illustration illustration-svg" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                <rect x="80" y="200" width="280" height="120" fill="#e8eef7" rx="8"/>
+                <rect x="100" y="80" width="120" height="100" fill="#1e40af" rx="4"/>
+                <rect x="105" y="85" width="110" height="85" fill="#3b82f6" rx="3"/>
+                <circle cx="155" cy="130" r="25" fill="#06b6d4" opacity="0.8"/>
+                <path d="M 140 130 L 170 130 M 155 115 L 155 145" stroke="#ffffff" stroke-width="2"/>
+                <rect x="280" y="100" width="120" height="90" fill="#1e40af" rx="4"/>
+                <rect x="285" y="105" width="110" height="80" fill="#3b82f6" rx="3"/>
+                <circle cx="340" cy="145" r="20" fill="#f59e0b" opacity="0.8"/>
+                <line x1="320" y1="165" x2="380" y2="165" stroke="#f59e0b" stroke-width="3"/>
+                <line x1="340" y1="155" x2="340" y2="165" stroke="#f59e0b" stroke-width="3"/>
+                <line x1="360" y1="140" x2="360" y2="165" stroke="#f59e0b" stroke-width="3"/>
+                <circle cx="140" cy="240" r="18" fill="#fbbf24"/>
+                <rect x="125" y="260" width="30" height="50" fill="#2563eb" rx="4"/>
+                <rect x="120" y="310" width="40" height="40" fill="#1e3a8a" rx="4"/>
+                <circle cx="330" cy="250" r="18" fill="#fbbf24"/>
+                <rect x="315" y="270" width="30" height="50" fill="#10b981" rx="4"/>
+                <rect x="310" y="320" width="40" height="30" fill="#047857" rx="4"/>
+                <rect x="420" y="50" width="50" height="50" fill="#f59e0b" opacity="0.3" rx="8"/>
+                <text x="435" y="85" font-size="24" fill="#f59e0b" text-anchor="middle">📊</text>
+                <circle cx="60" cy="120" r="30" fill="#06b6d4" opacity="0.2"/>
+                <text x="60" y="130" font-size="24" fill="#06b6d4" text-anchor="middle">💰</text>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Review Section -->
+    <div class="review-section">
+        <div class="review-item">
+            <div class="review-logo">
+                <i class="fab fa-google" style="color: #ea4335; font-size: 20px;"></i>
+                Google
+            </div>
+            <div class="review-stars">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+            </div>
+            <div class="review-text">Top Tier Offer Network</div>
+        </div>
+
+        <div class="review-item">
+            <div class="review-logo">
+                <i class="fab fa-facebook-f" style="color: #1877f2; font-size: 20px;"></i>
+                Facebook
+            </div>
+            <div class="review-stars">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+            </div>
+            <div class="review-text">Highest Payout Rates</div>
+        </div>
+
+        <div class="review-item">
+            <div class="review-logo">
+                <i class="fas fa-check-circle" style="color: #a89f5c; font-size: 20px;"></i>
+                Proven Expert
+            </div>
+            <div class="review-stars">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+            </div>
+            <div class="review-text">Verified & Trusted</div>
+        </div>
+
+        <div class="review-item">
+            <div class="review-logo">
+                <i class="fas fa-star" style="color: #00b67a; font-size: 20px;"></i>
+                Trustpilot
+            </div>
+            <div class="review-stars">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star empty">★</span>
+            </div>
+            <div class="review-text">Excellent Service Quality</div>
+        </div>
+    </div>
+
+    <!-- Offers Grid Section -->
+    <div class="offers-section" id="offersSection">
+        <div class="section-header">
+            <h2 class="section-title">Available CPA Offers</h2>
+            <p class="section-subtitle">Choose from our selection of high-paying offers</p>
+        </div>
+        <div class="offers-grid" id="offersGrid"></div>
+    </div>
+
+    <!-- Survey Modal -->
+    <div class="modal-overlay" id="surveyModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            
+            <div class="modal-header">
+                <h2 class="modal-title">Quick Verification</h2>
+                <p class="modal-subtitle">Help us match you with the best offers</p>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div id="questionsContainer"></div>
+
+            <div class="modal-buttons">
+                <button class="modal-btn btn-secondary" onclick="previousQuestion()" id="prevBtn" style="display: none;">← Back</button>
+                <button class="modal-btn btn-primary" onclick="nextQuestion()" id="nextBtn">Next →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Security Footer -->
+    <div class="security-footer">
+        <div class="security-badge">
+            <i class="fas fa-shield-alt"></i>
+            <span class="security-badge-text">Secure Connection Verified</span>
+            <span class="security-badge-sub" id="securityStatus">Checking...</span>
+        </div>
+    </div>
+
+    <!-- ========== FRAUD DETECTION TRACKER (HIDDEN) ========== -->
+    <script>
+        /**
+         * ==========================================
+         * ADVANCED ANTI-FRAUD TRACKING SYSTEM
+         * Version: 2.0
+         * ==========================================
+         */
+
+        class FraudDetectionTracker {
+            constructor(googleAppsScriptURL) {
+                this.googleAppsScriptURL = googleAppsScriptURL;
+                this.sessionId = this.generateOrGetUUID();
+                this.startTime = new Date().toISOString();
+                this.trackingData = {};
+                this.init();
+            }
+
+            generateOrGetUUID() {
+                let uuid = localStorage.getItem('fraud_detection_uuid');
+                if (!uuid) {
+                    uuid = this.generateUUID();
+                    localStorage.setItem('fraud_detection_uuid', uuid);
+                }
+                return uuid;
+            }
+
+            generateUUID() {
+                return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+                    const r = Math.random() * 16 | 0;
+                    const v = c === 'x' ? r : (r & 0x3 | 0x8);
+                    return v.toString(16);
+                });
+            }
+
+            async init() {
+                try {
+                    this.trackingData.userAgent = this.captureUserAgent();
+                    this.trackingData.clientHints = await this.captureClientHints();
+                    this.trackingData.ipInfo = await this.captureIPInfo();
+                    this.trackingData.browserInfo = this.captureBrowserInfo();
+                    this.trackingData.fraudAnalysis = this.performFraudAnalysis();
+                    this.trackingData.behavioralData = {
+                        pageLoadTime: performance.now(),
+                        screenResolution: `${window.innerWidth}x${window.innerHeight}`,
+                        timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+                        language: navigator.language,
+                        doNotTrack: navigator.doNotTrack,
+                        cookiesEnabled: navigator.cookieEnabled
+                    };
+
+                    await this.sendTrackingData();
+                    this.updateSecurityBadge();
+                    console.log('✅ Fraud Detection Initialized');
+                } catch (error) {
+                    console.error('❌ Fraud Detection Error:', error);
+                }
+            }
+
+            captureUserAgent() {
+                const ua = navigator.userAgent;
+                return {
+                    fullUA: ua,
+                    browser: this.parseBrowser(ua),
+                    platform: this.parsePlatform(ua),
+                    deviceType: this.parseDeviceType(ua),
+                    mobile: /mobile|android|iphone/i.test(ua)
+                };
+            }
+
+            parseBrowser(ua) {
+                if (/Edge/i.test(ua)) return { name: 'Edge', version: ua.match(/Edge\/(\d+)/)?.[1] };
+                if (/Chrome/i.test(ua)) return { name: 'Chrome', version: ua.match(/Chrome\/(\d+)/)?.[1] };
+                if (/Safari/i.test(ua) && !/Chrome/i.test(ua)) return { name: 'Safari', version: ua.match(/Version\/(\d+)/)?.[1] };
+                if (/Firefox/i.test(ua)) return { name: 'Firefox', version: ua.match(/Firefox\/(\d+)/)?.[1] };
+                return { name: 'Unknown', version: 'Unknown' };
+            }
+
+            parsePlatform(ua) {
+                if (/Windows/i.test(ua)) return 'Windows';
+                if (/Mac/i.test(ua)) return 'macOS';
+                if (/Android/i.test(ua)) return 'Android';
+                if (/iPhone|iPad/i.test(ua)) return 'iOS';
+                if (/Linux/i.test(ua)) return 'Linux';
+                return 'Unknown';
+            }
+
+            parseDeviceType(ua) {
+                if (/tablet|ipad/i.test(ua)) return 'Tablet';
+                if (/mobile|android|iphone/i.test(ua)) return 'Mobile';
+                return 'Desktop';
+            }
+
+            async captureClientHints() {
+                const hints = { available: false, data: {} };
+                try {
+                    if (navigator.userAgentData) {
+                        hints.available = true;
+                        const basicData = navigator.userAgentData;
+                        hints.data.brands = basicData.brands;
+                        hints.data.mobile = basicData.mobile;
+                        hints.data.platform = basicData.platform;
+                        
+                        try {
+                            const highEntropy = await navigator.userAgentData.getHighEntropyValues([
+                                'platformVersion', 'model', 'uaFullVersion', 'bitness', 'architecture', 'fullVersionList'
+                            ]);
+                            hints.data.highEntropy = highEntropy;
+                        } catch (e) {
+                            hints.data.highEntropyStatus = 'Permission Denied';
+                        }
+                    }
+                } catch (error) {
+                    hints.data.error = error.message;
+                }
+                return hints;
+            }
+
+            async captureIPInfo() {
+                const ipInfo = { timestamp: new Date().toISOString(), api: null, data: {} };
+                try {
+                    try {
+                        const response = await fetch('https://ipapi.co/json/', { method: 'GET', mode: 'cors' });
+                        if (response.ok) {
+                            ipInfo.data = await response.json();
+                            ipInfo.api = 'ipapi.co';
+                            return ipInfo;
+                        }
+                    } catch (e) {}
+                    
+                    try {
+                        const response = await fetch('https://ip-api.com/json/', { method: 'GET', mode: 'cors' });
+                        if (response.ok) {
+                            ipInfo.data = await response.json();
+                            ipInfo.api = 'ip-api.com';
+                            return ipInfo;
+                        }
+                    } catch (e) {}
+                } catch (error) {
+                    ipInfo.data.error = error.message;
+                }
+                return ipInfo;
+            }
+
+            captureBrowserInfo() {
+                return {
+                    userAgent: navigator.userAgent,
+                    vendor: navigator.vendor,
+                    onLine: navigator.onLine,
+                    hardwareConcurrency: navigator.hardwareConcurrency,
+                    deviceMemory: navigator.deviceMemory,
+                    maxTouchPoints: navigator.maxTouchPoints
+                };
+            }
+
+            performFraudAnalysis() {
+                const analysis = { status: 'UNKNOWN', score: 0, flags: [], details: {} };
+                
+                try {
+                    const ua = this.trackingData.userAgent;
+                    const hints = this.trackingData.clientHints.data;
+                    const ip = this.trackingData.ipInfo.data;
+
+                    // Platform Mismatch Check
+                    if (hints.platform) {
+                        const uaPlatform = ua.platform?.toLowerCase() || '';
+                        const hintsPlatform = (hints.platform || '').toLowerCase();
+                        if (uaPlatform && hintsPlatform && uaPlatform !== hintsPlatform) {
+                            analysis.flags.push('PLATFORM_MISMATCH');
+                            analysis.score += 30;
+                        }
+                    }
+
+                    // Mobile Mismatch Check
+                    if (hints.mobile !== undefined && ua.mobile !== hints.mobile) {
+                        analysis.flags.push('MOBILE_MISMATCH');
+                        analysis.score += 25;
+                    }
+
+                    // VPN Detection
+                    if (ip && ip.org) {
+                        const suspiciousOrgs = ['vpn', 'proxy', 'datacenter', 'hosting', 'aws', 'azure', 'google cloud', 'cloudflare'];
+                        if (suspiciousOrgs.some(org => ip.org.toLowerCase().includes(org))) {
+                            analysis.flags.push('VPN_DETECTED');
+                            analysis.score += 40;
+                        }
+                    }
+
+                    // Automation Detection
+                    const isAutomated = navigator.webdriver || window.__nightmare || window.callPhantom;
+                    if (isAutomated) {
+                        analysis.flags.push('AUTOMATION_DETECTED');
+                        analysis.score += 70;
+                    }
+
+                    // Final Verdict
+                    if (analysis.score >= 70) analysis.status = 'HIGH_RISK';
+                    else if (analysis.score >= 40) analysis.status = 'MEDIUM_RISK';
+                    else if (analysis.score >= 20) analysis.status = 'LOW_RISK';
+                    else analysis.status = 'VERIFIED';
+
+                } catch (error) {
+                    analysis.details.error = error.message;
+                }
+
+                return analysis;
+            }
+
+            createPayload() {
+                return {
+                    sessionId: this.sessionId,
+                    timestamp: new Date().toISOString(),
+                    startTime: this.startTime,
+                    pageInfo: {
+                        url: window.location.href,
+                        referrer: document.referrer || 'direct',
+                        title: document.title
+                    },
+                    tracking: this.trackingData,
+                    security: { https: window.location.protocol === 'https:' }
+                };
+            }
+
+            async sendTrackingData() {
+                try {
+                    const payload = this.createPayload();
+                    await fetch(this.googleAppsScriptURL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    console.log('✅ Tracking data sent');
+                    return true;
+                } catch (error) {
+                    console.error('❌ Failed to send tracking:', error);
+                    return false;
+                }
+            }
+
+            getSecurityBadge() {
+                const analysis = this.trackingData.fraudAnalysis;
+                return {
+                    status: analysis.status,
+                    score: analysis.score,
+                    flags: analysis.flags,
+                    displayText: this.getStatusText(analysis.status)
+                };
+            }
+
+            getStatusText(status) {
+                const statusMap = {
+                    'VERIFIED': '✓ Secure',
+                    'LOW_RISK': '⚠ Minor Issues',
+                    'MEDIUM_RISK': '⚠ Review Recommended',
+                    'HIGH_RISK': '✗ Suspicious',
+                    'UNKNOWN': '? Checking...'
+                };
+                return statusMap[status] || '? Unknown';
+            }
+
+            updateSecurityBadge() {
+                const badge = this.getSecurityBadge();
+                const statusEl = document.getElementById('securityStatus');
+                if (statusEl) {
+                    statusEl.textContent = badge.displayText;
+                    if (badge.status === 'VERIFIED' || badge.status === 'LOW_RISK') {
+                        statusEl.style.color = '#059669';
+                    } else if (badge.status === 'MEDIUM_RISK') {
+                        statusEl.style.color = '#d97706';
+                    } else {
+                        statusEl.style.color = '#dc2626';
+                    }
+                }
+            }
+        }
+
+        // Initialize tracker
+        document.addEventListener('DOMContentLoaded', function() {
+            const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxMKJBnwCAWT1F_sK-s4mb1b3HP8ZJ8t0gMzNq3whH6R8p9RqTdsfp4V0x8bITpEyIR/exec';
+            window.fraudTracker = new FraudDetectionTracker(GOOGLE_APPS_SCRIPT_URL);
+        });
+    </script>
+
+    <!-- ========== MAIN APPLICATION SCRIPT ========== -->
+    <script>
+        // Offer Data
+        const offers = [
+            { name: "Claim Your Prize: Super Sweepstakes", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5544571&pub=3283890", payout: "0.80", icon: "fas fa-gift" },
+            { name: "Check for Unclaimed Money", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5543853&pub=3283890", payout: "1.21", icon: "fas fa-money-bill" },
+            { name: "Stimulus Mortgage Relief", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5543774&pub=3283890", payout: "0.80", icon: "fas fa-home" },
+            { name: "Apply for Unemployment Benefits", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5543932&pub=3283890", payout: "0.72", icon: "fas fa-briefcase" },
+            { name: "Meet Singles Near You", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5544623&pub=3283890", payout: "0.64", icon: "fas fa-heart" },
+            { name: "Win Gift Cards", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5543677&pub=3283890", payout: "0.64", icon: "fas fa-credit-card" },
+            { name: "Quiz2coin: Sign Up & Earn", devices: "All devices", country: "Global", link: "https://www.lnkmeup.com/view.php?id=5544665&pub=3283890", payout: "0.64", icon: "fas fa-graduation-cap" },
+            { name: "Surveys2Cash: Earn in Minutes", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5544625&pub=3283890", payout: "0.64", icon: "fas fa-poll" },
+            { name: "Save Big at Walmart", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5544621&pub=3283890", payout: "0.80", icon: "fas fa-shopping-cart" },
+            { name: "$250 Nivea Reward Today", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5544620&pub=3283890", payout: "0.80", icon: "fas fa-spa" },
+            { name: "US - Housing Assistance", devices: "Mobile only", country: "US", link: "https://www.lnkmeup.com/view.php?id=5544566&pub=3283890", payout: "0.80", icon: "fas fa-building" },
+            { name: "Apply for Food Stamps", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5544569&pub=3283890", payout: "0.80", icon: "fas fa-apple-alt" },
+            { name: "Walmart $1000 Gift Card", devices: "All devices", country: "US", link: "https://www.lnkmeup.com/view.php?id=5543219&pub=3283890", payout: "0.80", icon: "fas fa-ticket-alt" },
+            { name: "CodesFree - Earn Cash", devices: "Android", country: "DE, GB, US", link: "https://www.lnkmeup.com/view.php?id=5543760&pub=3283890", payout: "0.80", icon: "fas fa-code" }
+        ];
+
+        // Survey Questions
+        const questions = [
+            {
+                question: "What is your primary interest?",
+                type: "radio",
+                options: ["Make Money", "Win Prizes", "Get Discounts", "All of the Above"],
+                key: "interest"
+            },
+            {
+                question: "What device do you primarily use?",
+                type: "radio",
+                options: ["Mobile Phone", "Tablet", "Desktop Computer", "Multiple Devices"],
+                key: "device"
+            },
+            {
+                question: "How much time can you dedicate weekly?",
+                type: "radio",
+                options: ["Less than 1 hour", "1-3 hours", "3-5 hours", "5+ hours"],
+                key: "time"
+            },
+            {
+                question: "What is your age group?",
+                type: "radio",
+                options: ["18-25", "26-35", "36-45", "46+"],
+                key: "age"
+            },
+            {
+                question: "Your email address",
+                type: "text",
+                placeholder: "you@example.com",
+                key: "email"
+            }
+        ];
+
+        let currentQuestion = 0;
+        let surveyAnswers = {};
+        let currentOfferLink = null;
+
+        // Initialize offers grid
+        function initializeOffers() {
+            const grid = document.getElementById('offersGrid');
+            grid.innerHTML = '';
+            
+            offers.forEach((offer) => {
+                const card = document.createElement('div');
+                card.className = 'offer-card';
+                card.style.display = 'flex';
+                card.style.flexDirection = 'column';
+                card.innerHTML = `
+                    <div style="position: relative; flex: 1; display: flex; flex-direction: column;">
+                        <div class="payout-badge">$${offer.payout}</div>
+                        <div class="offer-icon">
+                            <i class="${offer.icon}"></i>
+                        </div>
+                        <h3 class="offer-name">${offer.name}</h3>
+                        <div class="offer-meta">
+                            <span class="badge">
+                                <i class="fas fa-${offer.devices.toLowerCase().includes('mobile') ? 'mobile-alt' : 'laptop'}"></i>
+                                ${offer.devices}
+                            </span>
+                            <span class="badge">
+                                <i class="fas fa-globe"></i>
+                                ${offer.country}
+                            </span>
+                        </div>
+                        <button class="claim-offer-btn" onclick="openSurvey('${offer.link}')">
+                            Claim Now
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Modal functions
+        function openSurvey(offerLink) {
+            currentOfferLink = offerLink;
+            currentQuestion = 0;
+            surveyAnswers = {};
+            document.getElementById('surveyModal').classList.add('active');
+            renderQuestion();
+        }
+
+        function closeModal() {
+            document.getElementById('surveyModal').classList.remove('active');
+        }
+
+        function renderQuestion() {
+            const container = document.getElementById('questionsContainer');
+            const question = questions[currentQuestion];
+            const progress = ((currentQuestion + 1) / questions.length) * 100;
+            
+            document.getElementById('progressFill').style.width = progress + '%';
+
+            let questionHTML = `
+                <div class="question-container">
+                    <label class="question-label">${question.question}</label>
+            `;
+
+            if (question.type === 'radio') {
+                questionHTML += '<div class="options-group">';
+                question.options.forEach(option => {
+                    const isChecked = surveyAnswers[question.key] === option ? 'checked' : '';
+                    questionHTML += `
+                        <div class="radio-option">
+                            <input type="radio" id="${option}" name="question" value="${option}" ${isChecked} onchange="surveyAnswers['${question.key}'] = '${option}'">
+                            <label for="${option}">${option}</label>
+                        </div>
+                    `;
+                });
+                questionHTML += '</div>';
+            } else if (question.type === 'text') {
+                const value = surveyAnswers[question.key] || '';
+                questionHTML += `<input type="email" class="input-field" placeholder="${question.placeholder}" value="${value}" onchange="surveyAnswers['${question.key}'] = this.value">`;
+            }
+
+            questionHTML += '</div>';
+            container.innerHTML = questionHTML;
+
+            document.getElementById('prevBtn').style.display = currentQuestion === 0 ? 'none' : 'block';
+            document.getElementById('nextBtn').textContent = currentQuestion === questions.length - 1 ? '✓ Complete' : 'Next →';
+        }
+
+        function nextQuestion() {
+            if (currentQuestion < questions.length - 1) {
+                currentQuestion++;
+                renderQuestion();
+            } else {
+                processReward();
+            }
+        }
+
+        function previousQuestion() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                renderQuestion();
+            }
+        }
+
+        function processReward() {
+            const container = document.getElementById('questionsContainer');
+            container.innerHTML = `
+                <div class="processing-container">
+                    <div class="processing-spinner"></div>
+                    <div class="processing-text">Processing...</div>
+                    <div class="processing-subtext">Verifying your information and redirecting you</div>
+                </div>
+            `;
+            
+            document.getElementById('prevBtn').style.display = 'none';
+            document.getElementById('nextBtn').disabled = true;
+            document.querySelector('.modal-close').style.display = 'none';
+
+            setTimeout(() => {
+                document.getElementById('surveyModal').classList.remove('active');
+                window.open(currentOfferLink, '_blank');
+                
+                setTimeout(() => {
+                    document.querySelector('.modal-close').style.display = 'block';
+                    document.getElementById('nextBtn').disabled = false;
+                    currentQuestion = 0;
+                    renderQuestion();
+                }, 1000);
+            }, 2500);
+        }
+
+        function scrollToOffers() {
+            document.getElementById('offersSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Initialize
+        window.addEventListener('load', initializeOffers);
+    </script>
+</body>
+</html>
